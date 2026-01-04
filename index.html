@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="header">
+            <h1>Weather App</h1>
+        </div>
+        <hr>
+        <div class="search">
+            <input type="text" class="city-input" placeholder="Enter city name">
+            <button class="search-btn">Get Weather</button>
+            <button class="location-btn">Use My Location</button>
+        </div>
+        <hr>
+        <div class="weather">
+            <div class="current">
+                <div class="city-name">City Name</div>
+                <div class="date">Today</div>
+                <div class="temp">72°F</div>
+                <div class="condition">Sunny</div>
+                
+                <div class="details">
+                    <div class="detail humidity">
+                        <div class="label">Humidity</div>
+                        <div class="value">65%</div>
+                    </div>
+                    <div class="detail wind">
+                        <div class="label">Wind</div>
+                        <div class="value">5 mph</div>
+                    </div>
+                    <div class="detail feels">
+                        <div class="label">Feels Like</div>
+                        <div class="value">74°F</div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="forecast">
+                <div class="day 1">
+                    <div class="day-name">Mon</div>
+                    <div class="day-icon">☀️</div>
+                    <div class="day-temp">72°F</div>
+                </div>
+                <div class="day 2">
+                    <div class="day-name">Tue</div>
+                    <div class="day-icon">⛅</div>
+                    <div class="day-temp">68°F</div>
+                </div>
+                <div class="day 3">
+                    <div class="day-name">Wed</div>
+                    <div class="day-icon">🌧️</div>
+                    <div class="day-temp">65°F</div>
+                </div>
+                <div class="day 4">
+                    <div class="day-name">Thu</div>
+                    <div class="day-icon">☀️</div>
+                    <div class="day-temp">70°F</div>
+                </div>
+                <div class="day 5">
+                    <div class="day-name">Fri</div>
+                    <div class="day-icon">☁️</div>
+                    <div class="day-temp">69°F</div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="footer">
+            <div class="units">
+                <button class="unit-btn active">°F</button>
+                <button class="unit-btn">°C</button>
+            </div>
+            <div class="message">
+                Enter a city name or use your location to see weather
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

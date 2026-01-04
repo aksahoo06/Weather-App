@@ -1,0 +1,171 @@
+/* style.css - Minimal Weather App */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f8ff;
+    padding: 1rem;
+}
+
+.app {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header {
+    background: #3498db;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+.search {
+    padding: 1rem;
+    background: #f8f9fa;
+}
+
+.city-input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+.search-btn, .location-btn {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 0.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-btn {
+    background: #3498db;
+    color: white;
+}
+
+.location-btn {
+    background: #7f8c8d;
+    color: white;
+}
+
+.current {
+    padding: 1rem;
+    text-align: center;
+}
+
+.city-name {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 0.3rem;
+}
+
+.date {
+    color: #7f8c8d;
+    margin-bottom: 1rem;
+}
+
+.temp {
+    font-size: 3rem;
+    color: #e74c3c;
+    margin: 0.5rem 0;
+}
+
+.condition {
+    font-size: 1.2rem;
+    color: #34495e;
+    margin-bottom: 1rem;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 1rem 0;
+}
+
+.detail {
+    text-align: center;
+}
+
+.label {
+    color: #95a5a6;
+    font-size: 0.9rem;
+}
+
+.value {
+    font-size: 1.1rem;
+    color: #2c3e50;
+}
+
+.forecast {
+    padding: 1rem;
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+}
+
+.day {
+    min-width: 70px;
+    padding: 0.8rem;
+    background: #ecf0f1;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.day-name {
+    color: #3498db;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.day-icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.day-temp {
+    color: #2c3e50;
+}
+
+.footer {
+    padding: 1rem;
+    background: #f8f9fa;
+    text-align: center;
+}
+
+.units {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.unit-btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid #3498db;
+    background: white;
+    color: #3498db;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.unit-btn .active {
+    background: #3498db;
+    color: white;
+}
+
+.message {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
